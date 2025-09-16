@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Playfair Display", serif;
+}
+
+header {
+    display: flex;
+    background-color: #3d5598;
+   color: rgb(255, 255, 255);
+   font-family: "Playfair Display", serif;
+   text-align: center; 
+   justify-content: center;
+   color: white;
+}
+footer {
+    display: flex;
+    background-color: rgb(28, 28, 114);
+    color: rgb(255, 255, 255);
+    font-family: "Playfair Display", serif;
+    justify-content: flex-start;
+    color: white;
+    font-size: 15px;
+    padding: 15px;
+    box-shadow: 0px -5px 15px 5px rgba(0, 0, 0, 0.4); /* Altere esta linha */
+}
+
+.footer {
+    display: flex;
+    /* flex-direction: row; */
+    /* justify-content: flex-start; */
+    color: white;
+    text-decoration: none;
+}
+
+.divpai {
+    font-family: 'Merriweather', serif;
+  font-size: 1rem; /* Um bom tamanho para a maioria das telas, fácil de ler */
+  line-height: 1.6; /* Espaçamento entre as linhas, essencial para uma leitura confortável */
+  color: #333;
+}
+
+.InFocus {
+    font-family: 'Oswald', sans-serif;
+  font-weight: 700; /* '700' corresponde ao peso Bold (negrito) da fonte */
+  font-size: 4rem; /* Ajuste o tamanho da fonte conforme a necessidade, '4rem' é um bom ponto de partida */
+  text-transform: uppercase; /* Opcional: para deixar o título em maiúsculas, o que reforça o impacto */
+  letter-spacing: 0.1rem;
+  text-align: center;
+
+}
+
+
+.noticias {
+   font-family: 'Allura', cursive;
+  font-size: 2.5rem; 
+  line-height: 1.2; 
+  font-style: italic; 
+  /* color: #ffffff;   */
+}
+
+
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px; /* diminui o espaçamento para caber mais links */
+    background-color: rgb(28, 28, 114);
+    border: 1px solid rgb(28, 28, 114);
+    padding: 10px;
+    box-shadow: 5px 5px 10px 2px rgba(0,0,0,0.3);
+    font-size: 18px;
+
+    /* 👇 ajustes para rolagem */
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: thin;         /* Firefox */
+    scrollbar-color: #ffffff #1c1c72; /* Firefox */
+}
+
+/* Para Webkit (Chrome, Edge, Safari) */
+nav::-webkit-scrollbar {
+    height: 6px; /* altura da barra */
+}
+
+nav::-webkit-scrollbar-thumb {
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+nav::-webkit-scrollbar-track {
+    background: #1c1c72;
+}
+
+.nav {
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+    display: inline-block; /* impede quebra */
+    white-space: nowrap;
+}
+
+.nav:hover {
+    opacity: 0.8;
+}
+
+h3 {
+    color: rgb(17, 17, 110);
+    font-size: 10rem;
+    font-weight: bold;
+}
+
+.border{
+    display: flex;
+    color: black;
+    text-decoration: none;
+    font-size: 2.5vh;
+    flex-wrap: wrap;
+      flex-grow: 1;
+       object-fit: cover;
+}
+
+.noticia-linha {
+    display: flex; 
+    align-items: center; /* Centraliza a imagem e o texto verticalmente */
+    gap: 10vh; /* Adiciona espaçamento entre a imagem e o bloco de texto */
+    margin-bottom: 40px; /* Espaço entre cada item de notícia */
+    width: 95%; /* Opcional: para o layout não ficar muito largo */
+    border: 2px solid rgb(233, 229, 229);
+     box-shadow: 2px 3px 5px 2px rgba(0,0,0,0.3);
+     padding: 10px;
+     margin-left: 20px;
+}
+
+
+.noticia-linha img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover; /* Para garantir que a imagem preencha o espaço sem distorcer */
+    border-radius: 5px;
+    align-items: flex-end; /* Opcional: deixa a imagem com as bordas arredondadas */
+}
+
+
+.noticia-linha h3 {
+    font-size: 1.5rem; /* Ajuste o tamanho do título */
+    margin-bottom: 5px; /* Adiciona um pequeno espaçamento entre o título e o parágrafo */
+}
+
+.noticia-linha p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+ 
+#noticia-linha2 {
+margin-top: 10vh;
+}
